@@ -1,0 +1,724 @@
+{
+  "schema_version": 1,
+  "as_of_date": "2026-12-12",
+  "transition_banner": "Confirm who holds office on the interview date. Congressional terms change January 3, 2027. Governors have different inauguration dates.",
+  "official_links": {
+    "governor_roster": "https://www.nga.org/governors/",
+    "senator_roster": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+    "house_leadership": "https://www.house.gov/leadership",
+    "supreme_court": "https://www.supremecourt.gov/about/biographies.aspx",
+    "uscis_study_hub": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test",
+    "uscis_test_updates": "https://www.uscis.gov/citizenship/testupdates",
+    "find_representative": "https://www.house.gov/representatives/find-your-representative",
+    "find_senators": "https://www.senate.gov/senators/",
+    "find_governor": "https://www.usa.gov/state-governor"
+  },
+  "federal": {
+    "president": [
+      "Donald Trump",
+      "Donald J. Trump",
+      "Trump"
+    ],
+    "vice_president": [
+      "JD Vance",
+      "J.D. Vance",
+      "Vance"
+    ],
+    "speaker": [
+      "Mike Johnson",
+      "Johnson",
+      "James Michael Johnson"
+    ],
+    "speaker_transition_note": "Confirm the Speaker after each House election or leadership change.",
+    "chief_justice": [
+      "John Roberts",
+      "John G. Roberts, Jr."
+    ],
+    "president_party": [
+      "Republican",
+      "Republican Party"
+    ],
+    "supreme_court_count": [
+      "Nine (9)"
+    ]
+  },
+  "senate_term_change": "2027-01-03",
+  "senators_to_recheck": {
+    "AK": "Dan Sullivan",
+    "AL": "Tommy Tuberville",
+    "IA": "Joni Ernst",
+    "IL": "Dick Durbin",
+    "KS": "Roger Marshall",
+    "KY": "Mitch McConnell",
+    "LA": "Bill Cassidy",
+    "ME": "Susan Collins",
+    "MI": "Gary Peters",
+    "MN": "Tina Smith",
+    "MS": "Cindy Hyde-Smith",
+    "MT": "Steve Daines",
+    "NC": "Thom Tillis",
+    "NH": "Jeanne Shaheen",
+    "OH": "Jon Husted",
+    "SC": "Darline Graham",
+    "TX": "John Cornyn",
+    "WY": "Cynthia Lummis"
+  },
+  "governor_term_change": "2027-01-04",
+  "governors_to_recheck": {
+    "AL": "Kay Ivey",
+    "AR": "Sarah Huckabee Sanders",
+    "AZ": "Katie Hobbs",
+    "CA": "Gavin Newsom",
+    "CO": "Jared Polis",
+    "CT": "Ned Lamont",
+    "FL": "Ron DeSantis",
+    "GA": "Brian Kemp",
+    "GU": "Lou Leon Guerrero",
+    "HI": "Josh Green",
+    "IA": "Kim Reynolds",
+    "ID": "Brad Little",
+    "IL": "JB Pritzker",
+    "KS": "Laura Kelly",
+    "MA": "Maura Healey",
+    "MD": "Wes Moore",
+    "ME": "Janet Mills",
+    "MI": "Gretchen Whitmer",
+    "MN": "Tim Walz",
+    "NE": "Jim Pillen",
+    "NH": "Kelly Ayotte",
+    "NM": "Michelle Lujan Grisham",
+    "NV": "Joe Lombardo",
+    "NY": "Kathy Hochul",
+    "OH": "Mike DeWine",
+    "OK": "Kevin Stitt",
+    "OR": "Tina Kotek",
+    "PA": "Josh Shapiro",
+    "RI": "Dan McKee",
+    "SC": "Henry McMaster",
+    "SD": "Larry Rhoden",
+    "TN": "Bill Lee",
+    "TX": "Greg Abbott",
+    "VI": "Albert Bryan Jr.",
+    "VT": "Phil Scott",
+    "WI": "Tony Evers",
+    "WY": "Mark Gordon"
+  },
+  "jurisdictions": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "is_state": true,
+      "capital": "Montgomery",
+      "governor": "Kay Ivey",
+      "senators": [
+        "Katie Britt",
+        "Tommy Tuberville"
+      ]
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "is_state": true,
+      "capital": "Juneau",
+      "governor": "Jonathan Kreiss-Tomkins",
+      "senators": [
+        "Lisa Murkowski",
+        "Dan Sullivan"
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "is_state": true,
+      "capital": "Phoenix",
+      "governor": "Katie Hobbs",
+      "senators": [
+        "Mark Kelly",
+        "Ruben Gallego"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "is_state": true,
+      "capital": "Little Rock",
+      "governor": "Sarah Huckabee Sanders",
+      "senators": [
+        "John Boozman",
+        "Tom Cotton"
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "is_state": true,
+      "capital": "Sacramento",
+      "governor": "Gavin Newsom",
+      "senators": [
+        "Alex Padilla",
+        "Adam Schiff"
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "is_state": true,
+      "capital": "Denver",
+      "governor": "Jared Polis",
+      "senators": [
+        "Michael Bennet",
+        "John Hickenlooper"
+      ]
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "is_state": true,
+      "capital": "Hartford",
+      "governor": "Ned Lamont",
+      "senators": [
+        "Richard Blumenthal",
+        "Chris Murphy"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "is_state": true,
+      "capital": "Dover",
+      "governor": "Matt Meyer",
+      "senators": [
+        "Chris Coons",
+        "Lisa Blunt Rochester"
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "is_state": true,
+      "capital": "Tallahassee",
+      "governor": "Ron DeSantis",
+      "senators": [
+        "Rick Scott",
+        "Ashley Moody"
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "is_state": true,
+      "capital": "Atlanta",
+      "governor": "Brian Kemp",
+      "senators": [
+        "Jon Ossoff",
+        "Raphael Warnock"
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "is_state": true,
+      "capital": "Honolulu",
+      "governor": "Josh Green",
+      "senators": [
+        "Brian Schatz",
+        "Mazie Hirono"
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "is_state": true,
+      "capital": "Boise",
+      "governor": "Brad Little",
+      "senators": [
+        "Mike Crapo",
+        "Jim Risch"
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "is_state": true,
+      "capital": "Springfield",
+      "governor": "JB Pritzker",
+      "senators": [
+        "Dick Durbin",
+        "Tammy Duckworth"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "is_state": true,
+      "capital": "Indianapolis",
+      "governor": "Mike Braun",
+      "senators": [
+        "Todd Young",
+        "Jim Banks"
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "is_state": true,
+      "capital": "Des Moines",
+      "governor": "Kim Reynolds",
+      "senators": [
+        "Chuck Grassley",
+        "Joni Ernst"
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "is_state": true,
+      "capital": "Topeka",
+      "governor": "Laura Kelly",
+      "senators": [
+        "Jerry Moran",
+        "Roger Marshall"
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "is_state": true,
+      "capital": "Frankfort",
+      "governor": "Andy Beshear",
+      "senators": [
+        "Mitch McConnell",
+        "Rand Paul"
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "is_state": true,
+      "capital": "Baton Rouge",
+      "governor": "Jeff Landry",
+      "senators": [
+        "Bill Cassidy",
+        "John Kennedy"
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "is_state": true,
+      "capital": "Augusta",
+      "governor": "Janet Mills",
+      "senators": [
+        "Susan Collins",
+        "Angus King"
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "is_state": true,
+      "capital": "Annapolis",
+      "governor": "Wes Moore",
+      "senators": [
+        "Chris Van Hollen",
+        "Angela Alsobrooks"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "is_state": true,
+      "capital": "Boston",
+      "governor": "Maura Healey",
+      "senators": [
+        "Elizabeth Warren",
+        "Ed Markey"
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "is_state": true,
+      "capital": "Lansing",
+      "governor": "Gretchen Whitmer",
+      "senators": [
+        "Gary Peters",
+        "Elissa Slotkin"
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "is_state": true,
+      "capital": "Saint Paul",
+      "governor": "Tim Walz",
+      "senators": [
+        "Amy Klobuchar",
+        "Tina Smith"
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "is_state": true,
+      "capital": "Jackson",
+      "governor": "Tate Reeves",
+      "senators": [
+        "Roger Wicker",
+        "Cindy Hyde-Smith"
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "is_state": true,
+      "capital": "Jefferson City",
+      "governor": "Mike Kehoe",
+      "senators": [
+        "Josh Hawley",
+        "Eric Schmitt"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "is_state": true,
+      "capital": "Helena",
+      "governor": "Greg Gianforte",
+      "senators": [
+        "Steve Daines",
+        "Tim Sheehy"
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "is_state": true,
+      "capital": "Lincoln",
+      "governor": "Jim Pillen",
+      "senators": [
+        "Deb Fischer",
+        "Pete Ricketts"
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "is_state": true,
+      "capital": "Carson City",
+      "governor": "Joe Lombardo",
+      "senators": [
+        "Catherine Cortez Masto",
+        "Jacky Rosen"
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "is_state": true,
+      "capital": "Concord",
+      "governor": "Kelly Ayotte",
+      "senators": [
+        "Jeanne Shaheen",
+        "Maggie Hassan"
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "is_state": true,
+      "capital": "Trenton",
+      "governor": "Mikie Sherrill",
+      "senators": [
+        "Cory Booker",
+        "Andy Kim"
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "is_state": true,
+      "capital": "Santa Fe",
+      "governor": "Michelle Lujan Grisham",
+      "senators": [
+        "Martin Heinrich",
+        "Ben Ray Luján"
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "is_state": true,
+      "capital": "Albany",
+      "governor": "Kathy Hochul",
+      "senators": [
+        "Chuck Schumer",
+        "Kirsten Gillibrand"
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "is_state": true,
+      "capital": "Raleigh",
+      "governor": "Josh Stein",
+      "senators": [
+        "Thom Tillis",
+        "Ted Budd"
+      ]
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "is_state": true,
+      "capital": "Bismarck",
+      "governor": "Kelly Armstrong",
+      "senators": [
+        "John Hoeven",
+        "Kevin Cramer"
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "is_state": true,
+      "capital": "Columbus",
+      "governor": "Mike DeWine",
+      "senators": [
+        "Bernie Moreno",
+        "Jon Husted"
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "is_state": true,
+      "capital": "Oklahoma City",
+      "governor": "Kevin Stitt",
+      "senators": [
+        "James Lankford",
+        "Kevin Hern"
+      ]
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "is_state": true,
+      "capital": "Salem",
+      "governor": "Tina Kotek",
+      "senators": [
+        "Ron Wyden",
+        "Jeff Merkley"
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "is_state": true,
+      "capital": "Harrisburg",
+      "governor": "Josh Shapiro",
+      "senators": [
+        "John Fetterman",
+        "Dave McCormick"
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "is_state": true,
+      "capital": "Providence",
+      "governor": "Dan McKee",
+      "senators": [
+        "Jack Reed",
+        "Sheldon Whitehouse"
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "is_state": true,
+      "capital": "Columbia",
+      "governor": "Henry McMaster",
+      "senators": [
+        "Darline Graham",
+        "Tim Scott"
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "is_state": true,
+      "capital": "Pierre",
+      "governor": "Larry Rhoden",
+      "senators": [
+        "John Thune",
+        "Mike Rounds"
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "is_state": true,
+      "capital": "Nashville",
+      "governor": "Bill Lee",
+      "senators": [
+        "Marsha Blackburn",
+        "Bill Hagerty"
+      ]
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "is_state": true,
+      "capital": "Austin",
+      "governor": "Greg Abbott",
+      "senators": [
+        "John Cornyn",
+        "Ted Cruz"
+      ]
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "is_state": true,
+      "capital": "Salt Lake City",
+      "governor": "Spencer Cox",
+      "senators": [
+        "Mike Lee",
+        "John Curtis"
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "is_state": true,
+      "capital": "Montpelier",
+      "governor": "Phil Scott",
+      "senators": [
+        "Bernie Sanders",
+        "Peter Welch"
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "is_state": true,
+      "capital": "Richmond",
+      "governor": "Abigail Spanberger",
+      "senators": [
+        "Mark Warner",
+        "Tim Kaine"
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "is_state": true,
+      "capital": "Olympia",
+      "governor": "Bob Ferguson",
+      "senators": [
+        "Patty Murray",
+        "Maria Cantwell"
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "is_state": true,
+      "capital": "Charleston",
+      "governor": "Patrick Morrisey",
+      "senators": [
+        "Shelley Moore Capito",
+        "Jim Justice"
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "is_state": true,
+      "capital": "Madison",
+      "governor": "Tony Evers",
+      "senators": [
+        "Ron Johnson",
+        "Tammy Baldwin"
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "is_state": true,
+      "capital": "Cheyenne",
+      "governor": "Mark Gordon",
+      "senators": [
+        "John Barrasso",
+        "Cynthia Lummis"
+      ]
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "is_state": false,
+      "capital": "D.C. is not a state and does not have a capital.",
+      "governor": "D.C. does not have a governor.",
+      "senators": [
+        "D.C. has no U.S. senators."
+      ],
+      "rep_note": "You may name D.C.'s nonvoting Delegate or state that D.C. has no voting representatives in Congress."
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "is_state": false,
+      "capital": "San Juan",
+      "governor": "Jenniffer González-Colón",
+      "senators": [
+        "Puerto Rico has no U.S. senators."
+      ],
+      "rep_note": "You may name Puerto Rico's Resident Commissioner or state that Puerto Rico has no voting representatives in Congress."
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "is_state": false,
+      "capital": "Hagåtña",
+      "governor": "Lou Leon Guerrero",
+      "senators": [
+        "Guam has no U.S. senators."
+      ],
+      "rep_note": "You may name Guam's nonvoting Delegate or state that Guam has no voting representatives in Congress."
+    },
+    {
+      "code": "VI",
+      "name": "U.S. Virgin Islands",
+      "is_state": false,
+      "capital": "Charlotte Amalie",
+      "governor": "Albert Bryan Jr.",
+      "senators": [
+        "The U.S. Virgin Islands have no U.S. senators."
+      ],
+      "rep_note": "You may name the territory's nonvoting Delegate or state that it has no voting representatives in Congress."
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "is_state": false,
+      "capital": "Pago Pago",
+      "governor": "Pula'ali'i Nikolao Pula",
+      "senators": [
+        "American Samoa has no U.S. senators."
+      ],
+      "rep_note": "You may name American Samoa's nonvoting Delegate or state that it has no voting representatives in Congress."
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "is_state": false,
+      "capital": "Saipan",
+      "governor": "David M. Apatang",
+      "senators": [
+        "The Northern Mariana Islands have no U.S. senators."
+      ],
+      "rep_note": "You may name the territory's nonvoting Delegate or state that it has no voting representatives in Congress."
+    }
+  ]
+}
